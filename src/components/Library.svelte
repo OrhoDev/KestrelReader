@@ -508,6 +508,12 @@
       </div>
     {/each}
   </div>
+
+  {#if !isExtension}
+    <footer class="page-content" style="padding-block:1.5rem;text-align:center;font-size:0.75rem;color:var(--text-secondary);">
+      Made by <a href="https://hrustemovic.com" target="_blank" rel="author noopener" style="color:inherit;">Orhan Hrustemović</a>
+    </footer>
+  {/if}
 </div>
 
 {#if textImportMode}

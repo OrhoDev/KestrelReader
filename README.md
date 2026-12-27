@@ -32,6 +32,8 @@ Desktop: `npx tauri build` (requires Rust).
 
 No personal data collected. See [PRIVACY.md](PRIVACY.md).
 
+Made by [Orhan Hrustemović](https://hrustemovic.com).
+
 ## License
 
 MIT
